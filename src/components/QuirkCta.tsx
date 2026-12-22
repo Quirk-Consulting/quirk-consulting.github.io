@@ -10,19 +10,19 @@ type Props = {
 
 const links = [
   {
-    path: "/services/atlassian-consulting-services/",
-    label: "Atlassian consulting",
-    blurb: "Jira and Confluence set up to match how your teams actually work.",
+    path: "/services/jira-health-check/",
+    label: "Jira Health Check",
+    blurb: "Find out what is slowing your Jira down. $2,500 + GST, about one week.",
   },
   {
-    path: "/services/jira-service-management/",
-    label: "Jira Service Management",
-    blurb: "Service desks, request types and SLAs built properly the first time.",
+    path: "/jira-pricing-australia/",
+    label: "Jira cost calculator",
+    blurb: "Work out your licences and usage charges in a minute.",
   },
   {
-    path: "/services/atlassian-data-center-end-of-life/",
-    label: "Data Center end of life",
-    blurb: "Plan your move to Atlassian Cloud before support ends.",
+    path: "/services/migration-assessment/",
+    label: "Migration Assessment",
+    blurb: "Leaving Data Center? Know the scope, risks and cost first.",
   },
 ];
 
@@ -32,16 +32,16 @@ export function QuirkCta({ variant, placement }: Props) {
       <div className="p-3 m-2 text-sm border rounded-lg bg-primary/5 border-primary/20">
         <p className="font-medium text-foreground">Need a hand with Jira?</p>
         <p className="mt-1 text-xs text-muted-foreground">
-          Quirk is an Australian Atlassian partner. We set up Jira, JSM and
-          Confluence so they reflect your business.
+          Quirk is an Australian Atlassian partner. Our fixed-price Jira Health
+          Check shows you what to fix first.
         </p>
         <a
-          href={quirkUrl("/services/atlassian-consulting-services/", `${placement}-services`)}
+          href={quirkUrl("/services/jira-health-check/", `${placement}-health-check`)}
           target="_blank"
           rel="noopener"
           className="inline-flex items-center gap-1 mt-2 text-xs font-medium text-primary hover:underline"
         >
-          See how we help <ArrowRight className="w-3 h-3" />
+          See the Health Check <ArrowRight className="w-3 h-3" />
         </a>
       </div>
     );
